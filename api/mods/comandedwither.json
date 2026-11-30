@@ -1,7 +1,7 @@
 {
   "id": "comandedwither",
   "nombre": "Comanded Wither",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "autor": "Oliver",
   "categorias": [
     "jefes",
@@ -9,7 +9,7 @@
   ],
   "resumen": "Un Wither con un bloque de comandos que devora el terreno y evoluciona como el Wither Storm: 13 fases, rayos tractores, Withered Symbiont, Formidi-Bomb, las Bowels con la pelea final, la casa en ruinas, Infinite Grow y efectos de sonido propios.",
   "icono": "https://kikerayo.github.io/KatMods/img/comandedwither/icon.png",
-  "descarga": "https://kikerayo.github.io/KatMods/descargas/comandedwither-1.0.0.jar",
+  "descarga": "https://kikerayo.github.io/KatMods/descargas/comandedwither-1.1.0.jar",
   "subtitulo": "El Wither Storm de Oliver",
   "descripcion": "Un Wither con un bloque de comandos que devora el terreno y evoluciona como el Wither Storm: 13 fases, rayos tractores, Withered Symbiont, Formidi-Bomb, las Bowels con la pelea final, Rundown House e Infinite Grow.",
   "loader": "fabric",
@@ -23,21 +23,21 @@
   "sugiere": [],
   "licencia": "All-Rights-Reserved",
   "novedades": [
-    "13 fases: Wither, joroba, cíclope, tentáculos, Juggernaut, Destroyer, Devourer, Split, 6.5 y World Eater",
-    "Rayos tractores que salen de los ojos, barren el suelo y te jalan; barra de jefe naranja y se ve desde 50.000 bloques",
-    "Withered Symbiont, Libro del Bloque de Comandos, Super TNT y Formidi-Bomb: se parte en 3 y vuelve a levantarse",
-    "Las Bowels: entra por el agujero con una perla de ender y destruye el Bloque de Comandos con la Herramienta de Bloque de Comandos"
+    "Tamaño de Wither Storm de verdad, modelo más oscuro con dientes brillantes, rayos en cono que salen de los ojos y carga sus propios chunks",
+    "Rising animation del Juggernaut, ojos morados 30 s antes de sacar cabezas, generación de 10 s temblando y calaveras con estela de fuego",
+    "Herramientas de Bloque de Comandos (espada, pico, hacha y pala) como ítems propios y nuevos efectos de sonido",
+    "Teléfono con TikTok: llora con \"proyectadas\"; dile \"tranquilo amigo ya pasó\" y te deja manejarlo desde su cabeza (con tu skin)"
   ],
   "totales": {
     "bloques": 1,
-    "items": 5,
+    "items": 10,
     "entidades": 8
   },
   "archivo": {
-    "nombre": "comandedwither-1.0.0.jar",
-    "url": "https://kikerayo.github.io/KatMods/descargas/comandedwither-1.0.0.jar",
-    "bytes": 1597681,
-    "sha256": "2b81b9481a2dafcc59e3dc3a8fac75a6a10f0de2b8202e1d5ea4774750e26ed1"
+    "nombre": "comandedwither-1.1.0.jar",
+    "url": "https://kikerayo.github.io/KatMods/descargas/comandedwither-1.1.0.jar",
+    "bytes": 2608625,
+    "sha256": "84492ddd049804ff3e1b1a20ee2544cb2c57f3af7fe7dd304acf6c65c6e5de23"
   },
   "contenido": "https://kikerayo.github.io/KatMods/api/mods/comandedwither/contenido.json"
 }

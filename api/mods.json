@@ -73,7 +73,7 @@
     {
       "id": "comandedwither",
       "nombre": "Comanded Wither",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "autor": "Oliver",
       "categorias": [
         "jefes",
@@ -81,7 +81,7 @@
       ],
       "resumen": "Un Wither con un bloque de comandos que devora el terreno y evoluciona como el Wither Storm: 13 fases, rayos tractores, Withered Symbiont, Formidi-Bomb, las Bowels con la pelea final, la casa en ruinas, Infinite Grow y efectos de sonido propios.",
       "icono": "https://kikerayo.github.io/KatMods/img/comandedwither/icon.png",
-      "descarga": "https://kikerayo.github.io/KatMods/descargas/comandedwither-1.0.0.jar",
+      "descarga": "https://kikerayo.github.io/KatMods/descargas/comandedwither-1.1.0.jar",
       "detalle": "https://kikerayo.github.io/KatMods/api/mods/comandedwither.json"
     }
   ]

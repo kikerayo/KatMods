@@ -107,6 +107,10 @@
       linear-gradient(80deg,transparent 70%,#c040ff44 71% 74%,transparent 75%),
       radial-gradient(circle at 50% 15%,#8a20c055,transparent 50%), #0b0610;}
   .mod.comandedwither .features li::before{background:#ff9a2a; box-shadow:inset -2px -2px 0 #a85a10}
+  .renders{display:grid; grid-template-columns:repeat(2,1fr); gap:8px}
+  .renders a{display:block; border-radius:8px; overflow:hidden; border:1px solid #ffffff14; aspect-ratio:16/9; background:#000}
+  .renders img{width:100%; height:100%; object-fit:cover; display:block; transition:transform .25s}
+  .renders a:hover img{transform:scale(1.06)}
   .mod.iblock .banner{background:
       linear-gradient(180deg,transparent 40%,var(--card-2)),
       radial-gradient(circle at 20% 40%,#fe2c5588,transparent 35%),
@@ -323,7 +327,7 @@
             <div class="by">por <b>Oliver</b></div>
           </div>
           <div class="tags">
-            <span class="tag v">v1.0.0</span><span class="tag">Fabric</span><span class="tag">MC 26.2</span><span class="tag">Java 25</span>
+            <span class="tag v">v1.1.0</span><span class="tag">Fabric</span><span class="tag">MC 26.2</span><span class="tag">Java 25</span>
           </div>
           <p class="desc">Un Wither con un bloque de comandos que devora el terreno y evoluciona como el Wither Storm, desde un Wither normal hasta el World Eater, con su pelea final dentro de las Bowels.</p>
           <ul class="features">
@@ -332,7 +336,17 @@
             <li><b>Formidi-Bomb</b>: vence al Withered Symbiont, consigue el libro, fabrica la bomba y párte al Wither en 3 pedazos</li>
             <li><b>Las Bowels</b>: dispara una perla de ender al agujero y destruye el Bloque de Comandos con la Herramienta de Bloque de Comandos</li>
             <li><b>Invocación</b>: T de arena de almas con un bloque de comandos en medio y 3 calaveras (o en la casa en ruinas en 0,0)</li>
+            <li><b>Nuevo en 1.1</b>: tamaño de Wither Storm de verdad, <i>Rising animation</i> del Juggernaut, ojos morados antes de sacar cabezas, calaveras con fuego y carga sus propios chunks</li>
+            <li><b>Herramientas de Bloque de Comandos</b> (espada, pico, hacha y pala) y el <b>Teléfono con TikTok</b>: enséñale "proyectadas", dile <i>"tranquilo amigo ya pasó"</i> y te deja manejarlo desde su cabeza</li>
           </ul>
+          <div class="renders" aria-label="Renders del Comanded Wither">
+            <a href="img/comandedwither/renders/portada.jpg" target="_blank"><img src="img/comandedwither/renders/portada.jpg" alt="El Comanded Wither visto desde abajo contra la luz" title="Visto desde abajo contra la luz" loading="lazy"></a>
+            <a href="img/comandedwither/renders/cabezas.jpg" target="_blank"><img src="img/comandedwither/renders/cabezas.jpg" alt="Las 3 cabezas del Juggernaut en la noche" title="Las 3 cabezas del Juggernaut" loading="lazy"></a>
+            <a href="img/comandedwither/renders/pueblo.jpg" target="_blank"><img src="img/comandedwither/renders/pueblo.jpg" alt="El Comanded Wither arrasando un pueblo de noche" title="Arrasando un pueblo" loading="lazy"></a>
+            <a href="img/comandedwither/renders/fase7.jpg" target="_blank"><img src="img/comandedwither/renders/fase7.jpg" alt="La fase 7 vista desde lejos" title="Fase 7" loading="lazy"></a>
+            <a href="img/comandedwither/renders/comienzo.jpg" target="_blank"><img src="img/comandedwither/renders/comienzo.jpg" alt="El Comanded Wither generándose con su Bloque de Comandos" title="El comienzo" loading="lazy"></a>
+            <a href="img/comandedwither/renders/proyectada.jpg" target="_blank"><img src="img/comandedwither/renders/proyectada.jpg" alt="El Comanded Wither viendo proyectadas con rayos rojos en los ojos" title="Viendo proyectadas" loading="lazy"></a>
+          </div>
           <div class="items" aria-label="Texturas de Comanded Wither">
             <img src="img/comandedwither/cabeza.png" alt="Cabeza del Comanded Wither" title="Cabeza del Comanded Wither">
             <img src="img/comandedwither/comanded_wither_spawn_egg.png" alt="Huevo de Comanded Wither" title="Huevo de Comanded Wither">
@@ -341,10 +355,15 @@
             <img src="img/comandedwither/super_tnt.png" alt="Super TNT" title="Super TNT">
             <img src="img/comandedwither/formidi_bomb.png" alt="Formidi-Bomb" title="Formidi-Bomb">
             <img src="img/comandedwither/withered_nether_star.png" alt="Estrella del Nether marchita" title="Estrella del Nether marchita">
+            <img src="img/comandedwither/command_block_sword.png" alt="Espada de Bloque de Comandos" title="Espada de Bloque de Comandos">
+            <img src="img/comandedwither/command_block_pickaxe.png" alt="Pico de Bloque de Comandos" title="Pico de Bloque de Comandos">
+            <img src="img/comandedwither/command_block_axe.png" alt="Hacha de Bloque de Comandos" title="Hacha de Bloque de Comandos">
+            <img src="img/comandedwither/command_block_shovel.png" alt="Pala de Bloque de Comandos" title="Pala de Bloque de Comandos">
+            <img src="img/comandedwither/tiktok_phone.png" alt="Teléfono con TikTok" title="Teléfono con TikTok">
           </div>
           <div class="actions">
-            <a class="btn btn-primary" href="descargas/comandedwither-1.0.0.jar" download>⬇ Descargar</a>
-            <span class="size">comandedwither-1.0.0.jar · 1.5 MB</span>
+            <a class="btn btn-primary" href="descargas/comandedwither-1.1.0.jar" download>⬇ Descargar</a>
+            <span class="size">comandedwither-1.1.0.jar · 2.5 MB</span>
           </div>
         </div>
       </article>

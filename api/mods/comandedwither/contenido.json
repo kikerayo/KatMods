@@ -13,14 +13,39 @@
       "textura": "https://kikerayo.github.io/KatMods/img/comandedwither/comanded_wither_spawn_egg.png"
     },
     {
+      "id": "comandedwither:command_block_axe",
+      "nombre": "Hacha de Bloque de Comandos",
+      "textura": "https://kikerayo.github.io/KatMods/img/comandedwither/command_block_axe.png"
+    },
+    {
       "id": "comandedwither:command_block_book",
       "nombre": "Libro del Bloque de Comandos",
       "textura": "https://kikerayo.github.io/KatMods/img/comandedwither/command_block_book.png"
     },
     {
+      "id": "comandedwither:command_block_pickaxe",
+      "nombre": "Pico de Bloque de Comandos",
+      "textura": "https://kikerayo.github.io/KatMods/img/comandedwither/command_block_pickaxe.png"
+    },
+    {
+      "id": "comandedwither:command_block_shovel",
+      "nombre": "Pala de Bloque de Comandos",
+      "textura": "https://kikerayo.github.io/KatMods/img/comandedwither/command_block_shovel.png"
+    },
+    {
+      "id": "comandedwither:command_block_sword",
+      "nombre": "Espada de Bloque de Comandos",
+      "textura": "https://kikerayo.github.io/KatMods/img/comandedwither/command_block_sword.png"
+    },
+    {
       "id": "comandedwither:super_tnt",
       "nombre": "Super TNT",
       "textura": "https://kikerayo.github.io/KatMods/img/comandedwither/super_tnt.png"
+    },
+    {
+      "id": "comandedwither:tiktok_phone",
+      "nombre": "Teléfono con TikTok",
+      "textura": "https://kikerayo.github.io/KatMods/img/comandedwither/tiktok_phone.png"
     },
     {
       "id": "comandedwither:withered_nether_star",
