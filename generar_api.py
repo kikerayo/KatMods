@@ -88,14 +88,14 @@ MODS = {
     "comandedwither": {
         "nombre": "Comanded Wither",
         "subtitulo": "El Wither Storm de Oliver",
-        "jar": "comandedwither-1.1.0.jar",
-        "version": "1.1.0",
+        "jar": "comandedwither-1.2.0.jar",
+        "version": "1.2.0",
         "categorias": ["jefes", "aventura"],
         "resumen": "Un Wither con un bloque de comandos que devora el terreno y evoluciona como el Wither Storm: 13 fases, rayos tractores, Withered Symbiont, Formidi-Bomb, las Bowels con la pelea final, la casa en ruinas, Infinite Grow y efectos de sonido propios.",
         "novedades": [
-            "Tamaño de Wither Storm de verdad, modelo más oscuro con dientes brillantes, rayos en cono que salen de los ojos y carga sus propios chunks",
+            "Pantalla de título nueva: logo Minecraft Wither y panorama con la cabeza del Comanded Wither asomándose detrás de una colina",
+            "Bedrock Port (.mcaddon para 1.26): 9 fases, rayos tractores, calaveras, invocación con la T y el mismo panorama en el menú",
             "Rising animation del Juggernaut, ojos morados 30 s antes de sacar cabezas, generación de 10 s temblando y calaveras con estela de fuego",
-            "Herramientas de Bloque de Comandos (espada, pico, hacha y pala) como ítems propios y nuevos efectos de sonido",
             "Teléfono con TikTok: llora con \"proyectadas\"; dile \"tranquilo amigo ya pasó\" y te deja manejarlo desde su cabeza (con tu skin)",
         ],
     },
